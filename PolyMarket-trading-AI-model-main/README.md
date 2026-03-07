@@ -720,15 +720,7 @@ Before making contributions, please:
 - The promise and challenges of crypto + AI applications, Vitalik Buterin: https://vitalik.eth.limo/general/2024/01/30/cryptoai.html
 - Superforecasting: How to Upgrade Your Company's Judgement, Schoemaker and Tetlock: https://hbr.org/2016/05/superforecasting-how-to-upgrade-your-companys-judgment
 
-## Contact
 
-For questions, support, or inquiries:
-
-- **Twitter/X**: [@blacksky_jose](https://x.com/blacksky_jose)
-- **Telegram**: [@blacksky_jose](https://t.me/blacksky_jose)
-- **GitHub Issues**: [Open an issue](https://github.com/BlackSky-Jose/PolyMarket-AI-agent-trading.git/issues)
-
-Enjoy using the CLI application! If you encounter any issues, feel free to open an issue on the repository or reach out through the contact channels above.
 
 **Important Legal Notice**: Before using this software for trading, please review and comply with:
 - Polymarket Terms of Service
